@@ -1,5 +1,3 @@
 Welcome to the Fishcotheque wiki!
 
-Check out our API to see what's possible: https://github.com/asyncjs/Fishcotheque/wiki/API/
-
-Just want to get started? Take a look at our example: https://github.com/asyncjs/Fishcotheque/wiki/Example/
+All the details for this repo are in the Readme, so just [head back to the main page](https://github.com/asyncjs/Fishcotheque).
